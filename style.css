@@ -34,6 +34,12 @@ body {
   border: 3px solid rgba(255, 255, 255, 0.35);
   padding: 3px;
   flex-shrink: 0;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.avatar-ring:hover {
+  border-color: rgba(255, 255, 255, 0.8);
+  transform: scale(1.06);
 }
 
 .avatar-inner {
@@ -47,6 +53,11 @@ body {
   font-size: 26px;
   color: white;
   font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.avatar-ring:hover .avatar-inner {
+  background: #C62828;
 }
 
 .header-text {
@@ -65,6 +76,11 @@ body {
   font-size: 22px;
   color: #ffffff;
   font-weight: 500;
+  transition: letter-spacing 0.3s ease;
+}
+
+.header-name:hover {
+  letter-spacing: 1px;
 }
 
 .header-badge {
@@ -74,6 +90,14 @@ body {
   padding: 4px 14px;
   font-size: 12px;
   color: #FFCDD2;
+  display: inline-block;
+  transition: background 0.3s ease, border-color 0.3s ease;
+  cursor: default;
+}
+
+.header-badge:hover {
+  background: rgba(229, 57, 53, 0.45);
+  border-color: rgba(229, 57, 53, 0.9);
 }
 
 .header-id {
@@ -82,6 +106,12 @@ body {
   right: 20px;
   font-size: 11px;
   color: rgba(255, 255, 255, 0.4);
+  transition: color 0.3s ease;
+  cursor: default;
+}
+
+.header-id:hover {
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .name-strip {
@@ -94,12 +124,24 @@ body {
   padding: 10px 20px;
   background: #F8FAFD;
   border-right: 1px solid #E0E8F4;
+  transition: background 0.3s ease;
+  cursor: default;
+}
+
+.ns-left:hover {
+  background: #EAF0FB;
 }
 
 .ns-right {
   flex: 1;
   padding: 10px 20px;
   background: #1565C0;
+  transition: background 0.3s ease;
+  cursor: default;
+}
+
+.ns-right:hover {
+  background: #0D47A1;
 }
 
 .ns-label {
@@ -140,6 +182,12 @@ body {
   background: #ffffff;
   border-radius: 12px;
   overflow: hidden;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(21, 101, 192, 0.12);
 }
 
 .card-left {
@@ -159,10 +207,20 @@ body {
 
 .card-head-blue {
   background: #1565C0;
+  transition: background 0.3s ease;
+}
+
+.card-head-blue:hover {
+  background: #0D47A1;
 }
 
 .card-head-red {
   background: #C62828;
+  transition: background 0.3s ease;
+}
+
+.card-head-red:hover {
+  background: #A31515;
 }
 
 .card-head-title {
@@ -185,6 +243,20 @@ body {
   display: flex;
   align-items: flex-start;
   border-bottom: 0.5px solid #EEF2F7;
+  transition: background 0.25s ease;
+  cursor: default;
+}
+
+.info-row:hover {
+  background: #F4F8FF;
+}
+
+.info-row:hover .info-key {
+  color: #1565C0;
+}
+
+.info-row:hover .info-val {
+  color: #0A1F44;
 }
 
 .info-key {
@@ -195,18 +267,25 @@ body {
   width: 110px;
   flex-shrink: 0;
   padding-top: 2px;
+  transition: color 0.25s ease;
 }
 
 .info-val {
   font-size: 14px;
   color: #0D2B55;
   font-weight: 500;
+  transition: color 0.25s ease;
 }
 
 .info-val-red {
   font-size: 14px;
   color: #C62828;
   font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.info-row:hover .info-val-red {
+  color: #A31515;
 }
 
 .address-row {
@@ -214,6 +293,13 @@ body {
   background: #F0F5FF;
   margin: 8px;
   border-radius: 8px;
+  transition: background 0.3s ease, transform 0.3s ease;
+  cursor: default;
+}
+
+.address-row:hover {
+  background: #E3EEFF;
+  transform: translateX(3px);
 }
 
 .address-key {
@@ -240,6 +326,11 @@ body {
   padding-bottom: 14px;
   position: relative;
   overflow: hidden;
+  transition: filter 0.3s ease;
+}
+
+.map-area:hover {
+  filter: brightness(1.06);
 }
 
 .map-grid {
@@ -307,6 +398,19 @@ body {
   position: relative;
   z-index: 2;
   letter-spacing: 0.5px;
+  margin-left: 20px;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.track-btn:hover {
+  background: #A31515;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(198, 40, 40, 0.35);
+}
+
+.track-btn:active {
+  transform: translateY(0px);
+  box-shadow: none;
 }
 
 .status-strip {
@@ -318,6 +422,13 @@ body {
   display: flex;
   align-items: center;
   gap: 10px;
+  transition: background 0.3s ease, border-color 0.3s ease;
+  cursor: default;
+}
+
+.status-strip:hover {
+  background: #FFF0F0;
+  border-color: #E53935;
 }
 
 .pulse-dot {
@@ -338,12 +449,7 @@ body {
   color: #C62828;
   font-weight: 500;
 }
-.track-btn{
-    margin-left: 20px;
-}
 
-
-/* for responsive code */
 /* ── RESPONSIVE ── */
 
 @media (max-width: 768px) {
