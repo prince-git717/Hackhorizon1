@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrap">
+
+    <div class="header">
+      <div class="avatar-ring">
+        <div class="avatar-inner" id="avatar">NK</div>
+      </div>
+      <div class="header-text">
+        <div class="header-label">Patient profile</div>
+        <div class="header-name" id="fullName">Nihal Kumar</div>
+        <div style="margin-top:6px;"><span class="header-badge">Active case</span></div>
+      </div>
+      <div class="header-id" id="userId">ID #MH-00421</div>
+    </div>
+
+    <div class="name-strip">
+      <div class="ns-left">
+        <div class="ns-label">Reported by</div>
+        <div class="ns-value" id="victimName">Victim name</div>
+      </div>
+      <div class="ns-right">
+        <div class="ns-label-w">Attending doctor</div>
+        <div class="ns-value-w" id="doctor">Dr. Mrinal Sharma</div>
+      </div>
+    </div>
+
+    <div class="body">
+
+      <div class="card card-left">
+        <div class="card-head card-head-blue">
+          <div class="dot"></div>
+          <span class="card-head-title">Patient information</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-key">Gender</span>
+          <span class="info-val" id="gender">Male</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-key">Age</span>
+          <span class="info-val" id="age">24 years</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-key">Parent name</span>
+          <span class="info-val-red" id="parent">Ramesh Kumar</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-key">Contact</span>
+          <span class="info-val" id="phone">+91 98765 43210</span>
+        </div>
+
+        <div class="address-row">
+          <div class="address-key">Home address</div>
+          <div class="address-val" id="address">
+            House No. 12, Sector 4<br>Dhanbad, Jharkhand — 826001
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-right">
+        <div class="card-head card-head-red">
+          <div class="dot"></div>
+          <span class="card-head-title">Live location</span>
+        </div>
+
+        <div class="map-area">
+          
+          <button class="track-btn" id="gpsBtn">GPS</button>
+          <button class="track-btn" id="cellBtn">Cell tower</button>
+        </div>
+
+        <div class="status-strip">
+          <div class="pulse-dot"></div>
+          <span class="status-text">GPS signal active · updating live</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -338,3 +338,150 @@ body {
   color: #C62828;
   font-weight: 500;
 }
+.track-btn{
+    margin-left: 20px;
+}
+
+
+/* for responsive code */
+/* ── RESPONSIVE ── */
+
+@media (max-width: 768px) {
+  .header {
+    height: auto;
+    padding: 16px;
+    flex-wrap: wrap;
+  }
+
+  .avatar-ring {
+    width: 60px;
+    height: 60px;
+  }
+
+  .avatar-inner {
+    font-size: 20px;
+  }
+
+  .header-name {
+    font-size: 16px;
+  }
+
+  .header-id {
+    position: static;
+    font-size: 10px;
+    width: 100%;
+    margin-top: 4px;
+  }
+
+  .name-strip {
+    flex-direction: column;
+  }
+
+  .ns-left,
+  .ns-right {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #E0E8F4;
+  }
+
+  .body {
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .card-left,
+  .card-right {
+    width: 100%;
+  }
+
+  .info-key {
+    width: 90px;
+    font-size: 10px;
+  }
+
+  .info-val,
+  .info-val-red {
+    font-size: 13px;
+  }
+
+  .map-area {
+    height: 160px;
+  }
+
+  .track-btn {
+    font-size: 11px;
+    padding: 8px 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .avatar-ring {
+    width: 50px;
+    height: 50px;
+  }
+
+  .avatar-inner {
+    font-size: 16px;
+  }
+
+  .header-name {
+    font-size: 14px;
+  }
+
+  .header-badge {
+    font-size: 10px;
+    padding: 3px 10px;
+  }
+
+  .ns-label,
+  .ns-label-w {
+    font-size: 9px;
+  }
+
+  .ns-value,
+  .ns-value-w {
+    font-size: 12px;
+  }
+
+  .info-row {
+    padding: 8px 12px;
+  }
+
+  .info-key {
+    width: 80px;
+    font-size: 9px;
+  }
+
+  .info-val,
+  .info-val-red {
+    font-size: 12px;
+  }
+
+  .address-val {
+    font-size: 12px;
+  }
+
+  .map-area {
+    height: 140px;
+  }
+
+  .track-btn {
+    font-size: 10px;
+    padding: 7px 12px;
+    margin-left: 8px;
+  }
+
+  .status-text {
+    font-size: 11px;
+  }
+
+  .card-head-title {
+    font-size: 10px;
+  }
+}
